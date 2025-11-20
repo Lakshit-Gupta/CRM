@@ -1,0 +1,238 @@
+{
+    "taskTemplates": [
+        {
+            "title": "Design UI/UX and wireframes",
+            "assignedTo": "3",
+            "priority": "high"
+        },
+        {
+            "title": "Implement frontend components",
+            "assignedTo": "5",
+            "priority": "high"
+        },
+        {
+            "title": "Build backend API and services",
+            "assignedTo": "6",
+            "priority": "high"
+        },
+        {
+            "title": "Write unit and integration tests",
+            "assignedTo": "7",
+            "priority": "medium"
+        },
+        {
+            "title": "Configure deployment pipeline",
+            "assignedTo": "8",
+            "priority": "medium"
+        },
+        {
+            "title": "Code review and optimization",
+            "assignedTo": "2",
+            "priority": "low"
+        }
+    ],
+    "teamMembers": [
+        {
+            "id": "0",
+            "name": "David Martinez",
+            "role": "Project Leader",
+            "avatar": "/images/user/user-08.jpg",
+            "status": "online"
+        },
+        {
+            "id": "1",
+            "name": "Musharof",
+            "role": "Owner",
+            "avatar": "/images/user/owner.jpg",
+            "status": "online"
+        },
+        {
+            "id": "2",
+            "name": "Naimur Rahman",
+            "role": "Lead Developer",
+            "avatar": "/images/user/user-02.jpg",
+            "status": "online"
+        },
+        {
+            "id": "3",
+            "name": "Shafiq Hossain",
+            "role": "UI/UX Designer",
+            "avatar": "/images/user/user-03.jpg",
+            "status": "busy"
+        },
+        {
+            "id": "4",
+            "name": "Alex Johnson",
+            "role": "Product Manager",
+            "avatar": "/images/user/user-01.jpg",
+            "status": "online"
+        },
+        {
+            "id": "5",
+            "name": "Sarah Williams",
+            "role": "Frontend Developer",
+            "avatar": "/images/user/user-04.jpg",
+            "status": "online"
+        },
+        {
+            "id": "6",
+            "name": "Michael Chen",
+            "role": "Backend Developer",
+            "avatar": "/images/user/user-05.jpg",
+            "status": "offline"
+        },
+        {
+            "id": "7",
+            "name": "Emma Davis",
+            "role": "QA Engineer",
+            "avatar": "/images/user/user-06.jpg",
+            "status": "busy"
+        },
+        {
+            "id": "8",
+            "name": "James Wilson",
+            "role": "DevOps Engineer",
+            "avatar": "/images/user/user-07.jpg",
+            "status": "online"
+        }
+    ],
+    "activePrompt": null,
+    "promptHistory": [
+        {
+            "id": "101",
+            "text": "Create a comprehensive dashboard for analytics with real-time data visualization",
+            "timestamp": "2025-11-18T10:30:00Z",
+            "status": "approved",
+            "tasks": [
+                {
+                    "id": "task-101-1",
+                    "title": "Design dashboard layout and components",
+                    "assignedTo": "3",
+                    "priority": "high",
+                    "completed": true,
+                    "approved": true
+                },
+                {
+                    "id": "task-101-2",
+                    "title": "Implement real-time data streaming",
+                    "assignedTo": "2",
+                    "priority": "high",
+                    "completed": true,
+                    "approved": true
+                },
+                {
+                    "id": "task-101-3",
+                    "title": "Build chart components with D3.js",
+                    "assignedTo": "5",
+                    "priority": "medium",
+                    "completed": true,
+                    "approved": true
+                },
+                {
+                    "id": "task-101-4",
+                    "title": "Create API endpoints for analytics data",
+                    "assignedTo": "6",
+                    "priority": "high",
+                    "completed": false,
+                    "approved": true
+                },
+                {
+                    "id": "task-101-5",
+                    "title": "Test dashboard performance and responsiveness",
+                    "assignedTo": "7",
+                    "priority": "medium",
+                    "completed": false,
+                    "approved": true
+                }
+            ]
+        },
+        {
+            "id": "102",
+            "text": "Implement a notification system with email and push notifications",
+            "timestamp": "2025-11-19T14:15:00Z",
+            "status": "approved",
+            "tasks": [
+                {
+                    "id": "task-102-1",
+                    "title": "Design notification UI patterns",
+                    "assignedTo": "3",
+                    "priority": "medium",
+                    "completed": true,
+                    "approved": true
+                },
+                {
+                    "id": "task-102-2",
+                    "title": "Set up email service integration",
+                    "assignedTo": "6",
+                    "priority": "high",
+                    "completed": true,
+                    "approved": true
+                },
+                {
+                    "id": "task-102-3",
+                    "title": "Implement push notification service",
+                    "assignedTo": "8",
+                    "priority": "high",
+                    "completed": true,
+                    "approved": true
+                },
+                {
+                    "id": "task-102-4",
+                    "title": "Build notification preferences UI",
+                    "assignedTo": "5",
+                    "priority": "low",
+                    "completed": true,
+                    "approved": true
+                }
+            ]
+        },
+        {
+            "id": "103",
+            "text": "Optimize application performance and reduce load times by 40%",
+            "timestamp": "2025-11-19T16:45:00Z",
+            "status": "approved",
+            "tasks": [
+                {
+                    "id": "task-103-1",
+                    "title": "Conduct performance audit and profiling",
+                    "assignedTo": "2",
+                    "priority": "high",
+                    "completed": true,
+                    "approved": true
+                },
+                {
+                    "id": "task-103-2",
+                    "title": "Implement code splitting and lazy loading",
+                    "assignedTo": "5",
+                    "priority": "high",
+                    "completed": true,
+                    "approved": true
+                },
+                {
+                    "id": "task-103-3",
+                    "title": "Optimize database queries and indexing",
+                    "assignedTo": "6",
+                    "priority": "high",
+                    "completed": true,
+                    "approved": true
+                },
+                {
+                    "id": "task-103-4",
+                    "title": "Set up CDN and caching strategies",
+                    "assignedTo": "8",
+                    "priority": "medium",
+                    "completed": true,
+                    "approved": true
+                },
+                {
+                    "id": "task-103-5",
+                    "title": "Validate performance improvements",
+                    "assignedTo": "7",
+                    "priority": "medium",
+                    "completed": true,
+                    "approved": true
+                }
+            ]
+        }
+    ]
+}
